@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT SKILLSTEST</title>
+
+  <style> 
+       body {
+            background-image: url('https://img.freepik.com/free-vector/modern-soft-yellow-watercolor-texture-beautiful-background_1055-13479.jpg?semt=ais_hybrid&w=740&q=80');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+        .container {
+            background-color: #e5c857;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 26px rgba(0, 0, 0, 0.901);
+            text-align: center;
+            width: 600px;
+        }
+        h2 {
+            font-family: 'Courier New', Courier, monospace;
+            color: #050000;
+
+        }
+        h1{
+            font-family: 'Times New Roman', Times, serif;
+            color: #000000;
+            background-color: #ede9d8;
+            text-align: center;
+            width: 560px;        
+            margin-bottom: 25px; 
+            padding: 11px;
+            border-radius: 11px;
+        }
+        input {
+            width: 500px;
+            margin: 8px 0;
+            padding: 8px;
+            border-radius: 6px;
+            border: 1px solid #a26c25;
+            text-align: center;
+        }
+        button {
+            margin-top: 12px;
+            padding: 8px 15px;
+            border: none;
+            border-radius: 6px;
+            color: #000000;
+            cursor: pointer;
+           
+        }
+        button:hover {
+            background: #ca950e;
+        }
+
+    </style>
+</head>
+<body>
+
+<!--container-->
+     <br><br><br><br><br>      <!--next line-->
+    <div class="container">
+
+         <h1>Food Ordering System 💸</h1> <!--Heading-->
+         <h2>Order now!</h2><!--subtitle-->
+
+         <br><br>
+
+         <h2>Food Menu:</h2>
+        <div class="menu">
+           <input type="checkbox" id="pasta">Pasta (₱80)<br>
+           <input type="checkbox" id="lasagna">Lasagna (₱150)<br>
+           <input type="checkbox" id="fries">Fries (₱60)<br>
+           <input type="checkbox" id="cookie">Cookie (₱40)<br>
+           <input type="checkbox" id="icecream">Ice Cream (₱70)<br>
+         </div>
+        
+         <!--button-->
+          <button py-click="calculate_order">Order</button> <!-- shows items + total -->
+          <div id="compute"></div> 
+
+
+         <br>
+
+        <!--placeholders-->
+        <h2>Customer Details:</h2>
+        <input type="text" id="name" placeholder="Enter your name">
+        <input type="number" id="number" placeholder="Enter your number">
+        <input type="text" id="location" placeholder="Enter your location">
+
+        <!--button-->
+        <button py-click="generate_order">Generate Order</button> <!-- shows customer details + summary -->
+<div id="output"></div>
+ 
+    </div>
+
+
+    <!-- connects -->
+    <py-config>
+        [[fetch]]
+        files = ["main.py"]
+    </py-config>
+      <script type="py" src="main.py"></script>
+
+
+</body>
+</html>
